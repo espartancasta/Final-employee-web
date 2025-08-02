@@ -1,0 +1,38 @@
+<div class="container" style="width: 35vw;">
+
+
+  <!-- Título -->
+  <div mat-dialog-title>
+    <h3 style="color: blueviolet; text-align: center;">Employee Form</h3>
+  </div>
+
+  <div mat-dialog-content>
+    <!-- Nombre -->
+    <mat-form-field appearance="fill" style="width: 100%;">
+      <input matInput [(ngModel)]="data.name" type="text" placeholder="Enter name" />
+      <mat-icon matSuffix>person</mat-icon>
+    </mat-form-field>
+
+    <br>
+
+    <!-- Email -->
+    <mat-form-field appearance="fill" style="width: 100%;">
+      <input matInput [(ngModel)]="data.email" type="email" placeholder="Enter email" />
+      <mat-icon matSuffix>email</mat-icon>
+    </mat-form-field>
+
+    <br>
+
+    <!-- Salario -->
+    <mat-form-field appearance="fill" style="width: 100%;">
+      <input matInput [(ngModel)]="data.salary" type="number" placeholder="Enter salary" />
+      <mat-icon matSuffix>attach_money</mat-icon>
+    </mat-form-field>
+  </div>
+
+  <!-- Acciones -->
+  <div mat-dialog-actions align="center">
+    <button (click)="addOrEditEmployee(data)" mat-flat-button color="primary">Submit</button>
+    <button mat-flat-button (click)="dialogRef.close()" color="warn">Cancel</button>
+  </div>
+</div>
